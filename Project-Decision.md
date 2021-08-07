@@ -1,0 +1,1 @@
+As a team, we hacve officially an unanimously decided to implement numeric analysis methods as our chosen project.
