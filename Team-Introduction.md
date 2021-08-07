@@ -1,6 +1,6 @@
 ## The team working on the app is composed of:
 - Adrián Alberto Gutiérrez Leal
-- Santiago Hidaldo Ocampo
+- Santiago Hidalgo Ocampo
 - Manuela Herrera López
 - Simon Flórez Silva
 
