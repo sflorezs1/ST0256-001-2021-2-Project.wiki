@@ -4,6 +4,6 @@ The purpose of this Wiki is to map every step that leads to the implementation o
 
 ## Authors:
 - Adrián Alberto Gutiérrez Leal
-- Santiago Hidaldo Ocampo
+- Santiago Hidalgo Ocampo
 - Manuela Herrera López
 - Simon Flórez Silva
