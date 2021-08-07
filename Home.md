@@ -6,8 +6,7 @@ analysis methods in an easy-to-use, user friendly
 application.
 
 Authors:
-The team is composed of:
--Adrián Alberto Gutiérrez Leal
--Manuela Herrera López
--Santiago Hidaldo Ocampo
--Simon Flórez Silva
+* Adrián Alberto Gutiérrez Leal
+* Manuela Herrera López
+* Santiago Hidaldo Ocampo
+* Simon Flórez Silva
